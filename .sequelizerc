@@ -1,0 +1,8 @@
+const path = require('path');
+
+module.exports = {
+  env: 'config',
+  config: path.resolve('build', 'db-config.json'),
+  'migrations-path': path.resolve('build', 'libs', 'db', 'migrations'),
+  'models-path': path.resolve('build', 'libs', 'db', 'models'),
+};

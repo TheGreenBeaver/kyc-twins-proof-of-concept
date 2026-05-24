@@ -1,0 +1,18 @@
+export enum PartnerApp {
+  FIRST = 'FIRST',
+  SECOND = 'SECOND',
+  THIRD = 'THIRD',
+}
+
+export enum KycStatus {
+  NOT_STARTED = 'NOT_STARTED',
+  INIT = 'INIT',
+  PENDING = 'PENDING',
+  ON_HOLD = 'ON_HOLD',
+  COMPLETED = 'COMPLETED',
+  DECLINED = 'DECLINED',
+  FAILED = 'FAILED',
+  CANCELED = 'CANCELED',
+  REQUESTED = 'REQUESTED',
+  EXPIRED = 'EXPIRED',
+}

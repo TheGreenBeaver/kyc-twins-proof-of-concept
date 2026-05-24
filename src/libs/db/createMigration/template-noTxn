@@ -1,0 +1,10 @@
+import type { Migration } from 'sequelize-cli';
+
+export default {
+  up: async (queryInterface, Sequelize) => {
+
+  },
+  down: async (queryInterface, Sequelize) => {
+
+  },
+} satisfies Migration;

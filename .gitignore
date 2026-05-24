@@ -1,0 +1,10 @@
+.idea/
+dump.rdb
+node_modules/
+dist/
+yarn-error.log
+**/.DS_Store
+.npmrc
+.env
+exec-logs/
+build/

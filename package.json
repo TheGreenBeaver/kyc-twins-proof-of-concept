@@ -1,0 +1,53 @@
+{
+  "name": "kyc-twins-proof-of-concept",
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "lint": "tsc --noEmit && eslint src --report-unused-disable-directives",
+    "start": "node dist/src/index.js",
+    "start:dev": "NODE_OPTIONS=\"--trace-warnings\" tsx watch --include \"./src/**/*\" src/index.ts",
+    "build": "tsc",
+    "build:dev": "tsc --outDir build",
+    "migrate": "sequelize db:migrate",
+    "migrate:dev": "tsx src/libs/db/runMigrations.ts && rm -rf build",
+    "migration:create": "tsx src/libs/db/createMigration/createMigration.ts"
+  },
+  "engines": {
+    "npm": "please-use-yarn",
+    "yarn": "~1.22.22",
+    "node": "~22.14.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@stylistic/eslint-plugin": "5.10.0",
+    "@types/cors": "2.8.19",
+    "@types/express": "5.0.6",
+    "@types/lodash": "4.17.24",
+    "@types/luxon": "3.7.1",
+    "@types/node": "25.6.2",
+    "dotenv": "17.4.2",
+    "eslint": "10.3.0",
+    "eslint-import-resolver-typescript": "4.4.4",
+    "eslint-plugin-import": "2.32.0",
+    "globals": "17.6.0",
+    "tsx": "4.21.0",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.59.2"
+  },
+  "dependencies": {
+    "axios": "^1.16.0",
+    "cors": "2.8.6",
+    "express": "5.2.1",
+    "helmet": "8.1.0",
+    "luxon": "3.7.2",
+    "pg": "8.20.0",
+    "pg-hstore": "2.3.4",
+    "reflect-metadata": "^0.2.2",
+    "sequelize": "6.37.8",
+    "sequelize-cli": "6.6.5",
+    "sequelize-typescript": "2.1.6",
+    "winston": "3.19.0",
+    "yup": "1.7.1"
+  }
+}
